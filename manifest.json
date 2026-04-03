@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "CloudFront Launcher",
+  "version": "1.0",
+  "description": "Opens CloudFront page in a popup window",
+  "permissions": ["tabs", "declarativeNetRequest"],
+  "host_permissions": ["*://*.salesforce.com/*", "*://*.servicenow.com/*", "*://*.my.connect.aws/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16a.png",
+    "48": "icons/icon48a.png",
+    "128": "icons/icon128a.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16a.png",
+      "32": "icons/icon32a.png",
+      "48": "icons/icon48a.png",
+      "128": "icons/icon128a.png"
+    }
+  }
+}
